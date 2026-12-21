@@ -1,0 +1,10 @@
+name: ara3254
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shoemaking Quote Builder — builds an honest shoemaking quote from materials, bench time and margin (ARA 3254, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3254:
+    main: src/main.cr
